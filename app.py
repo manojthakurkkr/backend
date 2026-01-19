@@ -2,6 +2,10 @@ from flask import Flask, jsonify
 
 app = Flask(__name__)
 
+@app.route("/")
+def home():
+    return "Hello from Flask Backend"
+
 @app.route("/api")
 def api():
     return jsonify({"message": "Hello from Flask Backend"})
